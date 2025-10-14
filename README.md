@@ -139,5 +139,3 @@ como entrega del **examen final de la materia de Ciencia de Datos (EDA completo)
 ---
 
 🦖 *“Explorar el pasado con datos nos permite entender la historia de la vida en la Tierra.”*
-
-```
